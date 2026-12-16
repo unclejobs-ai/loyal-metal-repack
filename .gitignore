@@ -1,0 +1,4 @@
+repack_tq1
+*.gguf
+*.o
+.DS_Store
